@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "e-14-forensic-engine",
+    "slug": "e-14-forensic-engine",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      }
+    },
+
+    "experimental": {
+      "reactNativeDevTools": false
+    }
+  }
+}
+
